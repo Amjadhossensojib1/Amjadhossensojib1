@@ -1,6 +1,6 @@
 ![Mobile Application Developer | Android & Flutter | Backend with Node.js (Express)](https://media.licdn.com/dms/image/v2/D5616AQEUmJ7LL-EL_w/profile-displaybackgroundimage-shrink_350_1400/B56ZmHHMhEJsAY-/0/1758908437557?e=1798070400&v=beta&t=OljZEiBxqovy0GzEimP7w1KtJsFq2CpwAJUfJNvDt-g)
 
-#### Hi, I'm Amjad Hossen👋
+# Hi, I'm Amjad Hossen👋
 #### Mobile Application Developer | Android & Flutter | Backend with Node.js (Express)
 
 Passionate Mobile Application Developer specializing in Android (Java & XML) and Flutter (Dart).
