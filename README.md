@@ -1,6 +1,7 @@
-👋 Hi, I'm Amjad Hossen
-🚀 Mobile Application Developer | Android (Java) | Flutter | Node.js
 <p align="center">
+  <img src="assets/github-banner.png" alt="Amjad Hossen - Mobile Application Developer" width="100%" />
+</p><h1 align="center">👋 Hi, I'm Amjad Hossen</h1>
+<h3 align="center">🚀 Mobile Application Developer | Android (Java) | Flutter | Node.js</h3><p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Android+Developer+%7C+Java+%26+XML;Flutter+Developer+%7C+Dart;Backend+Developer+%7C+Node.js+%26+Express;Building+Ideas+Into+Real+Applications" alt="Typing SVG" />
 </p><p align="center">
   <img src="https://komarev.com/ghpvc/?username=Amjadhossensojib1&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
@@ -45,18 +46,16 @@ I'm a passionate Mobile Application Developer focused on building modern, user-f
 An Islamic mobile application featuring a Tasbih counter, Quran audio, prayer times, Qibla direction, Duas, and more.
 
 Technologies: Java, XML, Firebase, REST APIs.
-
 📚 CareerShiksha
 An educational application providing diploma engineering study materials, semester-wise books, and PDF learning resources.
 
 Technologies: Android, Java, XML, Firebase.
-
 📊 DailyTrack
 A productivity application focused on daily activity tracking and organizing everyday tasks.
 
 Technologies: Android, Java, XML.
 
-
+Explore all my repositories
 📊 GitHub Analytics
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Amjadhossensojib1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
@@ -96,7 +95,6 @@ Technologies: Android, Java, XML.
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p><p align="center">
-  <b>💻 Code. Create. Innovate. Repeat.</b>
-  <br />
+  <b>💻 Code. Create. Innovate. Repeat.</b><br />
   ⭐ Thanks for visiting my GitHub profile!
 </p>
