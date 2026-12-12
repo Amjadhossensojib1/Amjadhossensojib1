@@ -65,15 +65,27 @@ Explore all my repositories
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAmjadhossensojib1&query=%24.public_repos&label=Public%20Repositories&color=blue&style=for-the-badge&logo=github" alt="Public Repositories" />
   <img src="https://img.shields.io/github/stars/Amjadhossensojib1?affiliations=OWNER&style=for-the-badge&color=yellow&label=Total%20Stars" alt="Total Stars" />
   <img src="https://img.shields.io/github/followers/Amjadhossensojib1?style=for-the-badge&color=green&label=Followers" alt="Followers" />
-</p>🏆 GitHub Achievements
+<h2>🏆 GitHub Achievements</h2>
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amjadhossensojib1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" alt="GitHub Trophies" />
+  <img
+    src="https://gitshine.com/trophy?username=Amjadhossensojib1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4"
+    width="100%"
+    alt="GitHub Trophies"
+  />
+</p>
 </p>🔥 Contribution Streak
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Amjadhossensojib1&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>📈 Contribution Activity Graph
+<h2>📈 Contribution Activity Graph</h2>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Amjadhossensojib1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+  <img
+    src="https://gitshine.com/graph?username=Amjadhossensojib1&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="Contribution Activity Graph"
+  />
+</p>
 </p>📅 GitHub Contribution Calendar
 <p align="center">
   <img src="https://ghchart.rshah.org/409ba5/Amjadhossensojib1" width="100%" alt="GitHub Contribution Calendar" />
